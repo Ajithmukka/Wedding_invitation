@@ -15,7 +15,6 @@ export default function FinalSection() {
   return (
     <motion.section
       ref={ref}
-      style={{ scale, opacity }}
       className="relative min-h-screen flex items-center justify-center py-24 px-6 overflow-hidden"
       id="final"
     >
