@@ -1,3 +1,4 @@
+import { Analytics } from '@vercel/analytics/react'
 import HeroSection from './sections/HeroSection'
 import CoupleSection from './sections/CoupleSection'
 import WeddingDetailsSection from './sections/WeddingDetailsSection'
@@ -14,6 +15,7 @@ function App() {
       <ReceptionSection />
       <FinalSection />
       <Footer />
+      <Analytics />
     </main>
   )
 }
